@@ -1,0 +1,22 @@
+# Python bytecode and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# FreeCAD automatic backups and lock files
+*.FCBak
+*.FCStd1
+*.FCStd2
+*.FCStd-lock
+
+# RoboDK temporary/local files
+*.rdk~
+*.rdk.bak
+
+# Local inspection output and captured video frames
+_*.png
+_video_frames/
+
+# Archived local cache is not source material
+archive/backups/python_cache/
