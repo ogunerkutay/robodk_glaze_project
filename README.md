@@ -2,6 +2,8 @@
 
 This folder contains a FreeCAD/RoboDK simulation of a three-cup ceramic glazing cell: two conveyors, a central glaze tank, a two-fork external gripper, and a straight rear pneumatic pusher.
 
+![RoboDK ceramic glazing cell scene](docs/images/glazing-cell-scene.png)
+
 ## Folder Layout
 
 - `build_glazing_cell.py`: rebuilds the FreeCAD model and final STL assets.
